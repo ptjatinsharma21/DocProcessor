@@ -1,0 +1,26 @@
+SERVICE AGREEMENT CONTRACT
+
+This agreement is entered into between Acme Corp ("Client") and TechServices Ltd ("Provider").
+
+Scope of Services
+The Provider agrees to deliver software development services including architecture design,
+implementation, testing, and documentation as outlined in Schedule A.
+
+Payment Terms
+The Client agrees to pay $15,000 per month payable within 30 days of invoice.
+Late payments will incur a 1.5% monthly interest charge.
+
+Term and Termination
+This agreement commences on January 1, 2025 and continues for 12 months.
+Either party may terminate with 30 days written notice.
+
+Confidentiality
+Both parties agree to maintain strict confidentiality of all proprietary information
+shared during the course of this engagement.
+
+Governing Law
+This contract shall be governed by the laws of the State of Delaware.
+
+Signatures
+Client: _________________ Date: _________
+Provider: _______________ Date: _________
